@@ -1,0 +1,68 @@
+/* --- Global Reset --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  /* --- Base Page Styles --- */
+  body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+    padding: 20px; /* Gives overall page margin */
+  }
+  
+  /* --- Layout Containers --- */
+  .main-container,
+  .card-container {
+    max-width: 1200px;
+    margin: 0 auto; /* Centers horizontally */
+    text-align: center;
+  }
+  
+  /* --- Header Section --- */
+  .main-container {
+    padding: 40px 0;
+  }
+  
+  .main-container h6 {
+    font-size: 20px;
+    margin-bottom: 10px;
+  }
+  
+  /* --- Card Layout --- */
+  .card-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px; /* Space between cards */
+    flex-wrap: wrap;
+  }
+  
+  .card {
+    background-color: #fff;
+    padding: 15px;
+    width: 250px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    text-align: center;
+  }
+  
+  .card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 6px;
+  }
+  
+  .card h4 {
+    margin-top: 10px;
+    font-size: 18px;
+  }
+  
+  .card p {
+    margin-top: 8px;
+    font-size: 14px;
+    color: #555;
+  }
+  

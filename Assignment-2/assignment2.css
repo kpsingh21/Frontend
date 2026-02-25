@@ -1,0 +1,158 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;700&family=Dela+Gothic+One&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+  }
+  
+.container{
+    width: 50%;
+    height: 900px;
+    margin: 0 auto;
+    padding: 40px;
+    background-image: url(./assets/background-2.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+.logo{
+    color: white;
+    text-align: center;
+    font-size: xx-large;
+    font-weight: 900;
+    margin-bottom: 5px;
+    margin-top: 20px;
+    font-family: 'Dela Gothic One';
+}
+
+.tagline{
+    display: block;
+    width: fit-content;
+    margin: 0 auto;
+    background-color: yellow;
+    border-radius: 50px 0px 50px 50px;
+    padding: 10px;
+    font-family: 'Dela Gothic One';
+    color: #ffffffe3;
+}
+
+
+table {
+    border-collapse: collapse;
+     margin-top: 20px;
+     margin-bottom: 20px;
+     margin-right: 5px;
+     margin-left: 5px;
+     width: 100%;
+}
+
+th {
+    padding-top: 12px;
+    padding-bottom: 12px;
+    text-align: center;
+    background-color: rgb(216, 216, 14);
+    color: #ffffffe3;
+    border-collapse: collapse;
+    font-family: 'Dela Gothic One';
+  }
+  td{
+    color: rgb(172, 172, 18);
+    font-family: 'Rubik';
+  }
+
+  p{
+    color: rgb(172, 172, 18);
+  }
+  .no{
+    color: rgb(172, 172, 18);
+  }
+  th, td {
+    border-left: 1px solid whitesmoke; 
+    padding: 8px; 
+  }
+
+  .bank-details{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    margin-bottom: 20px;
+  }
+
+  .horizontalline{
+    border: 1px solid yellow;
+    width: 140px;
+  }
+
+  .signatureline{
+    position: absolute;
+    right: 102px;
+    top: 20px;
+    }
+
+.headings{
+    text-transform: uppercase;
+    color: white;
+    font-size: medium;
+    font-weight: 900;
+}
+.website{
+  color: white;
+  font-size: small;
+  font-weight: 900;
+  margin-top: 15px;
+}
+
+.date{
+    background-color: rgb(216, 216, 14);
+    color: whitesmoke;
+    border-radius: 0 50px 50px;
+    padding: 5px;
+}
+
+.tc{
+  margin-top: 10px;
+  margin-bottom: 10px;
+  line-height: 1.2;
+  width: 500px;
+}
+
+.tax{
+  margin-top: 5px;
+}
+
+tr th:first-child {
+  border-radius: 0 0 0 20px;
+}
+
+tr th:last-child {
+  border-radius: 0 0 20px 0;
+}
+
+tr th:first-child{
+  border-left: none;
+}
+
+tr td:first-child {
+  border-left: none;
+}
+
+.signature{
+  position: relative;
+}
+
+.signature .signatureheading{
+  position: absolute;
+  right :200px
+}
+
+.terms-condition{
+  margin-top: 80px;
+}
+
+.details{
+  display: flex;
+  justify-content: space-between;
+  padding: 5px;
+}
+
+

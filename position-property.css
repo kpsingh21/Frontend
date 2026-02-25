@@ -1,0 +1,68 @@
+.fixed-top-navbar{
+    /* padding:30px; */
+    display: flex;
+    position: fixed;
+    top: 5px;
+    gap:15px;
+}
+
+.secondary-sticky-navbar{
+    padding: 60px;
+    display: flex;
+    position: sticky;
+    top: 5px;
+    gap:15px;
+}
+
+.container{
+    width: 700px;
+    height: 300px;
+    border: 1px solid red;
+    position: relative;
+}
+
+.sec-container{
+        /* position: relative; */
+        width: 500px;
+        height: 150px;
+        border: 1px solid red;
+        margin: 30px
+        /* left: 30px; */
+}
+
+.imgalignment{
+    /* position: relative; */
+    position: absolute;
+    top: 183px;
+    left:30px;
+}
+
+.div-1{
+    width:400px;
+    height:200px;
+    border: 1px solid rebeccapurple;
+}
+
+.div-2{
+    display: block;
+    width:400px;
+    height:200px;
+    border: 1px solid rebeccapurple;
+}
+
+
+.div-3{
+    display: inline;
+    width:400px;
+    height:200px;
+    border: 1px solid rebeccapurple;
+}
+
+
+.div-4{
+    display: inline-block;
+    width:400px;
+    height:200px;
+    border: 1px solid rebeccapurple;
+}
+

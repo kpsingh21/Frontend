@@ -1,0 +1,41 @@
+.top-navbar{
+    display: flex;
+    gap:20px;
+    position:fixed;
+    top: 0;
+    height:10px
+
+}
+
+.secondary-navbar{
+    display: flex;
+    gap:20px;
+    position:sticky;
+    top: 60px;
+}
+
+.fixed-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    border:1px solid greenyellow;
+  }
+
+  .sticky-nav {
+    position: sticky;
+    top: 60px; /* below fixed header */
+    border:1px solid greenyellow;
+
+  }
+
+  .card {
+    position: relative;
+  }
+  .badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+  }
+    
+  

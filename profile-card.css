@@ -1,0 +1,27 @@
+.heading {
+    width: 300px;
+    margin: auto;
+}
+
+li{
+    display: inline;
+}
+
+ul{
+    display: flex;
+}
+
+
+
+.custom-cookie .modal-content .modal-body .switch input[type="checkbox"]+label{
+    height: calc(2.5rem * 0.8) !important;
+  
+}
+  
+.custom-cookie .modal-content .modal-body .switch input[type="checkbox"]+label::before {
+    width: 100% !important;
+}  
+
+table tbody tr td {
+    padding: 24px 15px !important;
+}

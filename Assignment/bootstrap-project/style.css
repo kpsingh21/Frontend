@@ -1,0 +1,39 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+.custom-container{
+    padding-right: 15px;
+    padding-left: 15px;
+    margin-right: 55px;
+    margin-left: 55px;
+}
+
+body{
+    box-sizing: border-box;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.42857143;
+    color: #333;
+}
+
+h1{
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+p{
+    margin-bottom: 10px;
+
+}
+
+.row{
+    display: flex;
+}
+
+.col-sm-4-2{
+    box-sizing: border-box;
+    width:90px;
+    padding: 20px;
+    margin:10px
+}

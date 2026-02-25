@@ -1,0 +1,46 @@
+.container{
+    position: relative;
+}
+
+img{
+    width: 100%;
+    height: auto;
+}
+
+.topleft{
+    position: absolute;
+    top:0;
+    left: 0;
+    color: aqua;
+}
+
+
+.topright{
+    position: absolute;
+    top:0;
+    right: 0;
+    color: aqua;
+}
+
+.bottomleft{
+    position: absolute;
+    bottom:0;
+    left: 0;
+    color: aqua;
+}
+
+
+.bottomright{
+    position: absolute;
+    bottom:0;
+    right: 0;
+    color: aqua;
+}
+
+.center{
+    position: absolute;
+    top: 50%;
+    width:100%;
+    color: aqua;
+    text-align: center;
+}

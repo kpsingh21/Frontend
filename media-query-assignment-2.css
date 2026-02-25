@@ -1,0 +1,43 @@
+.header{
+    border: 1px solid blue;
+    text-align: center;
+}
+
+.dashboard{
+    display: grid;
+    grid-template-columns: 1fr;
+
+}
+
+.card{
+    border: 1px solid red;
+    text-align: center;
+}
+
+.sidebar{
+    display: none;
+    border: 1px solid rgb(226, 240, 25);
+
+}
+
+
+@media (min-width:768px) and (max-width:1199px) {
+
+    .sidebar{
+        display: block;
+    }
+    .dashboard{
+        grid-template-columns: 1fr 1fr ;
+    }
+}
+
+
+@media (min-width:1200px) {
+    .dashboard{
+        grid-template-columns: 1fr 1fr ;
+    }
+    .sidebar{
+        display: block;
+    }
+    
+}
